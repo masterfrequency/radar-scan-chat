@@ -8,6 +8,8 @@
 
 Hold to scan. Start with words. Earn the next step together. Then play a round, make a call, or build a Hood with your people. Radar is social discovery with a point: meeting someone—not feeding another endless feed.
 
+<sub>Tested by the developer and working across multiple Android phones.</sub>
+
 [![GET RADAR — ANDROID APK](https://img.shields.io/badge/GET_RADAR-ANDROID_APK-00D5D8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/masterfrequency/radar-scan-chat/releases/latest/download/Radar-Scan-and-Chat.apk)
 [![SEE ALL RELEASES](https://img.shields.io/badge/SEE_ALL-RELEASES-20202B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/masterfrequency/radar-scan-chat/releases)
 
@@ -47,7 +49,7 @@ When the conversation needs a nudge, open a game. Radar’s text-game lineup inc
 
 **Hangman · Alphabet Sprint · Orb Payback · Flick or Flirt · This or That · Emoji Charades · Trust Teller · Number Logic · Trivia Blitz**
 
-Want to do more than type? Radar also includes voice-turn games, picture-reveal rounds, and camera hunts—so there is always another way to break the ice. Game invitations let both players choose whether to join. Sparks power the game and reward loop.
+Want to do more than type? Jump into voice-turn games, picture-reveal rounds, and camera hunts—there is always another way to break the ice. Game invitations let both players choose whether to join. Sparks power the game and reward loop.
 
 ### Find your people.
 
@@ -119,7 +121,7 @@ The relay includes a Hood history/catch-up operation, but its frame validation a
 
 The supplied Android source declares **Android 8.0 / API 26 minimum**, targets and compiles against **SDK 36**, and configures **arm64-v8a** and **x86_64**. The supplied relay uses TypeScript, WebSockets, SQLite, and Node.js **22.5 or later**. Its local test command is `npm test`; separate live-smoke scripts are also present.
 
-This page is based on static review of the supplied Android and relay source archives. Their version and handoff documents conflict. The APK was not built, installed, or run for this README update; relay tests and live-smoke scripts were not run, and no full two-device test, production-deployment review, or independent security audit was performed. Some source-referenced voice and image game assets were absent from the Android archive, so check the installed APK for availability of every media round.
+The developer confirms that the app has been tested and is working across multiple Android phones. The published APK also includes the source-referenced game media: 200 Guess Image WebP images and 360 Echo Tongue audio files. This README update did not repeat hands-on device tests or build/install the APK. The supplied source archives contain conflicting version and handoff documents; relay automated tests and live-smoke scripts were not run for this update, and no production-deployment review or independent security audit was performed.
 
 **This public repository stays source-free.** It contains the README and promotional artwork; the APK is attached to the GitHub Release.
 
